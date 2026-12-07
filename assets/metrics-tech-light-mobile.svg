@@ -51,7 +51,7 @@
         <animate attributeName="stroke-opacity" values="0.46;0.9;0.46" dur="6.25s" repeatCount="indefinite" />
       </rect>
       <text x="252" y="166" class="metric-label">Contribs</text>
-      <text x="252" y="214" class="metric-value">5</text>
+      <text x="252" y="214" class="metric-value">4</text>
       <text x="336" y="214" class="metric-note">year</text>
       <rect x="252" y="231" width="77" height="5" rx="3" fill="url(#metrics-mobile-light-bar)">
         <animate attributeName="width" values="36;77;57;77" dur="6.8s" repeatCount="indefinite" />

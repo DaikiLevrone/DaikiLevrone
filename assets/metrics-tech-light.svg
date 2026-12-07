@@ -55,7 +55,7 @@
         <animate attributeName="stroke-opacity" values="0.46;0.9;0.46" dur="6.25s" repeatCount="indefinite" />
       </rect>
       <text x="316" y="195" class="metric-label">Contributions</text>
-      <text x="316" y="250" class="metric-value">5</text>
+      <text x="316" y="250" class="metric-value">4</text>
       <text x="434" y="250" class="metric-note">calendar</text>
       <rect x="316" y="272" width="77" height="6" rx="3" fill="url(#metrics-light-bar)">
         <animate attributeName="width" values="36;77;57;77" dur="6.8s" repeatCount="indefinite" />
