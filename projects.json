@@ -1,12 +1,12 @@
 {
   "profile": {
     "owner": "DaikiLevrone",
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-28",
     "stats": {
-      "publicRepositories": 12,
-      "contributions": 84,
-      "commits": 74,
-      "createdRepositories": 3
+      "publicRepositories": 14,
+      "contributions": 112,
+      "commits": 100,
+      "createdRepositories": 5
     },
     "technologyPolicy": "Use the declared professional stack plus public repository evidence; exclude auxiliary generated language noise such as Hack, Gherkin, Less and vendored packages.",
     "selectionCriteria": [
